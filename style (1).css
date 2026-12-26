@@ -1,0 +1,12 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#050505;color:#E8DDC8;overflow-x:clip}
+.hero{height:450vh}
+.stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:#050505}
+canvas{display:block;width:100%;height:100%}
+.shade,.brand,.loader{position:absolute;pointer-events:none}
+.shade{inset:0;opacity:0;background:radial-gradient(ellipse 75% 30% at 50% 50%,rgba(5,5,5,.86),rgba(5,5,5,.45) 70%,transparent)}
+.brand{left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;opacity:0;text-shadow:0 4px 40px rgba(0,0,0,.8)}
+h1{font:400 clamp(3.5rem,19vw,19rem)/1 Italiana,Didot,"Bodoni MT",serif;letter-spacing:var(--ls,.08em);padding-left:var(--ls,.08em);white-space:nowrap}
+p{font:300 clamp(.68rem,1.35vw,1.15rem)/1.6 Jost,Futura,sans-serif;letter-spacing:.5em;padding-left:.5em;margin-top:clamp(8px,2vh,24px);text-shadow:0 0 6px #050505,0 0 18px #050505}
+.loader{left:50%;bottom:calc(12% + env(safe-area-inset-bottom,0px));width:120px;height:1px;margin-left:-60px;background:#e8ddc822;transition:opacity .6s}
+.loader i{display:block;height:100%;background:#E8DDC8;transform-origin:left;transform:scaleX(0)}
